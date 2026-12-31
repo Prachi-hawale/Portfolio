@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal profile website of Alex Morgan, a Frontend Web Developer building clean, responsive, and modern web experiences.">
+  <title>Prachi Hawale</title>
+
+  <!-- Modern Google Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main stylesheet (Pure CSS3, no frameworks) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==================================================
+       1. Header & Navigation (Pure CSS Mobile Menu)
+       ================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Brand Logo / Name -->
+      <a href="#home" class="brand" aria-label="Prachi Hawale">
+        <span class="brand-mark" aria-hidden="true">PH</span>
+        <span class="brand-text">Prachi Hawale</span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================================================
+         2. Home / Hero Section
+         ================================================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="text-gradient">Prachi Hawale</span>
+          </h1>
+          <p class="hero-subtitle">Frontend Web Developer</p>
+          <p class="hero-intro">
+            A BCA Computer Application student at Tulsi College of Computer Science & IT, Beed, passionate about Full
+            Stack Development, Python, and building clean, highly responsive modern websites.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <!-- Hero Profile Image -->
+        <figure class="hero-visual">
+          <div class="profile-frame">
+            <img src="photo.jpeg" class="profile-img" width="420" height="420">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         3. About Me Section
+         ================================================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title">Turning Ideas into Digital Experience.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm <strong>a</strong>, BCA Computer Application student at Tulsi College of Computer Science & IT,
+              Turning Ideas <span class="gradient-text">into</span> Digital <span
+                class="gradient-text">Experience</span>.
+            </p>
+            <p>
+              I have knowledge of <strong>HTML5</strong>,<strong>CSS3</strong>, <strong>JavaScript</strong>,
+              <strong>Bootstrap</strong>, <strong>PHP</strong>, and <strong>MySQL</strong>.
+              I enjoy designing user-friendly interfaces and developing interactive web applications.
+            </p>
+            <p>
+              I have created projects such as E-commerce websites, Restaurant websites, and Faculty Portfolio
+              websites.
+              I am continuously improving my technical skills and exploring new technologies.
+              I believe in learning through practical projects and turning creative ideas into functional websites.
+            </p>
+          </div>
+
+          <!-- Highlight Cards -->
+          <div class="about-highlights">
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Responsive First</h3>
+                <p>Fluid layouts tailored smoothly for mobile, tablet, and desktop screens.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon highlight-icon--teal" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Clean &amp; Semantic Code</h3>
+                <p>Readable, well-structured HTML5 and CSS3 built for accessibility and growth.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4"></path>
+                  <path d="m16.2 7.8 2.9-2.9"></path>
+                  <path d="M18 12h4"></path>
+                  <path d="m16.2 16.2 2.9 2.9"></path>
+                  <path d="M12 18v4"></path>
+                  <path d="m4.9 19.1 2.9-2.9"></path>
+                  <path d="M2 12h4"></path>
+                  <path d="m4.9 4.9 2.9 2.9"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Continuous Learner</h3>
+                <p>Expanding skills across frontend frameworks, Python, and relational databases.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         4. Skills Section
+         ================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">My Skills</p>
+          <h2 class="section-title">Technologies I work with</h2>
+          <p class="section-subtitle">Technologies and tools I use to design, build, and power responsive web
+            applications.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: HTML -->
+          <article class="skill-card skill-html">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="skill-tag">Core</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic HTML5 structure, accessible forms, and SEO-friendly markup.</p>
+            <div class="skill-meter" aria-label="Proficiency 95 percent">
+              <span class="skill-fill" style="--level: 95%;"></span>
+            </div>
+          </article>
+
+          <!-- Skill 2: CSS -->
+          <article class="skill-card skill-css">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2 2 7l10 5 10-5-10-5Z"></path>
+                  <path d="m2 17 10 5 10-5"></path>
+                  <path d="m2 12 10 5 10-5"></path>
+                </svg>
+              </span>
+              <span class="skill-tag">Core</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Modern Flexbox, Grid, custom properties, transitions, and responsive media queries.</p>
+            <div class="skill-meter" aria-label="Proficiency 92 percent">
+              <span class="skill-fill" style="--level: 92%;"></span>
+            </div>
+          </article>
+
+          <!-- Skill 3: Bootstrap -->
+          <article class="skill-card skill-bootstrap">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+                  <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+                  <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+                  <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+                </svg>
+              </span>
+              <span class="skill-tag">UI Library</span>
+            </div>
+            <h3>Bootstrap</h3>
+            <p>Rapid prototyping with responsive grids, utility classes, and reusable components.</p>
+            <div class="skill-meter" aria-label="Proficiency 85 percent">
+              <span class="skill-fill" style="--level: 85%;"></span>
+            </div>
+          </article>
+
+          <!-- Skill 4: JavaScript -->
+          <article class="skill-card skill-js">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"></path>
+                </svg>
+              </span>
+              <span class="skill-tag">Frontend</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive interfaces, DOM manipulation, events, and clean ES6+ fundamentals.</p>
+            <div class="skill-meter" aria-label="Proficiency 80 percent">
+              <span class="skill-fill" style="--level: 80%;"></span>
+            </div>
+          </article>
+
+          <!-- Skill 5: Python -->
+          <article class="skill-card skill-python">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" x2="20" y1="19" y2="19"></line>
+                </svg>
+              </span>
+              <span class="skill-tag">Backend</span>
+            </div>
+            <h3>Python</h3>
+            <p>Problem solving, scripting, data handling, and backend web development foundations.</p>
+            <div class="skill-meter" aria-label="Proficiency 78 percent">
+              <span class="skill-fill" style="--level: 78%;"></span>
+            </div>
+          </article>
+
+          <!-- Skill 6: MySQL -->
+          <article class="skill-card skill-mysql">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </span>
+              <span class="skill-tag">Database</span>
+            </div>
+            <h3>MySQL</h3>
+            <p>Relational database design, structured queries, joins, and data organization.</p>
+            <div class="skill-meter" aria-label="Proficiency 75 percent">
+              <span class="skill-fill" style="--level: 75%;"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         5. Projects Section
+         ================================================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Featured Work</p>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle"> Showcase of real-world responsive web applications, interactive websites, and
+            deployed platforms.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Personal Portfolio -->
+          <article class="project-card">
+            <div class="project-preview preview-portfolio" aria-hidden="true">
+              <img src="portfolio.jpeg" alt="">
+            </div>
+            <div class="project-body">
+              <span class="project-type">My Creative Space - Personal Portfolio</span>
+              <h3>Personal Portfolio</h3>
+              <p>A modern and responsive Personal Portfolio Website developed to showcase my skills, projects,
+                certifications, achievements, and professional journey with an attractive interface.</p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2: E-Commerce Website -->
+          <article class="project-card">
+            <div class="project-preview preview-ecommerce" aria-hidden="true">
+              <img src="ecommerce.jpeg">
+            </div>
+            <div class="project-body">
+              <span class="project-type">NovaCart E-Commerce Storefront UI preview</span>
+              <h3>E-Commerce Website</h3>
+              <p>A responsive dark-themed online shopping platform featuring product browsing, dynamic search and
+                category filtering, interactive shopping cart, user login/registration, and MySQL-backed order checkout.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Bootstrap</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: Restaurant Website -->
+          <article class="project-card">
+            <div class="project-preview preview-restaurant" aria-hidden="true">
+              <img src="foodie.jpeg" alt="">
+            </div>
+            <div class="project-body">
+              <span class="project-type">BiteCraft Restaurant Website and Booking UI preview</span>
+              <h3>Restaurant Website</h3>
+              <p>An elegant responsive restaurant landing page with interactive menu category tabs, chef specials
+                showcase, smooth scroll navigation, and a validated online table reservation form.</p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Bootstrap</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         6. Contact Section
+         ================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-header">
+            <p class="section-eyebrow eyebrow-light">Get In Touch</p>
+            <h2 class="section-title title-light">Let&rsquo;s build something great together</h2>
+            <p class="contact-desc">
+              I&rsquo;m open to frontend internships, freelance projects, and collaborations. Reach out directly through
+              email or connect with me on LinkedIn and GitHub.
+            </p>
+          </div>
+
+          <address class="contact-cards">
+            <!-- Email Card -->
+            <a href="mailto:alex.morgan@example.com" class="contact-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <span class="contact-info">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">prachi.ph1414@gmail.com</span>
+              </span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <!-- LinkedIn Card -->
+            <a href="https://www.linkedin.com/in/prachi-hawale-8184853a6?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6Z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <span class="contact-info">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value"></span>
+              </span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <!-- GitHub Card -->
+            <a href="https://github.com/Prachi-hawale" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                  </path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </span>
+              <span class="contact-info">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value"></span>
+              </span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       7. Footer
+       ================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Prachi Hawale. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        Back to top &uarr;
+      </a>
+    </div>
+  </footer>
+</body>
+
+</html>
